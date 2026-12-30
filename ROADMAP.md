@@ -1,6 +1,6 @@
 # Roadmap
 
-Статус всех этапов: запланирован. Текущая версия 0.0.0. Нумерация 0.10 означает десятый этап, а не 0.1; версия артефакта 0.10.0. Каждый этап зависит от предыдущего, переход только по запросу владельца после проверки.
+Владелец сообщил о завершении 0.7; наличие её кода в рабочей ветке необходимо проверить перед началом. Этапы 0.1–0.7 сохраняются как история. Новый план Medical Overhaul: десять этапов 0.8–0.16 и 1.0, переход только по запросу владельца после проверки.
 
 | Версия | Этап | Промпт |
 |---|---|---|
@@ -11,13 +11,17 @@
 | 0.5 | Медицинский интерфейс | [0.5-interface.md](updates/0.5-interface.md) |
 | 0.6 | Интерактивное лечение | [0.6-treatment-minigames.md](updates/0.6-treatment-minigames.md) |
 | 0.7 | Препараты и осложнения | [0.7-medication.md](updates/0.7-medication.md) |
-| 0.8 | Критические состояния и протезирование | [0.8-surgery.md](updates/0.8-surgery.md) |
-| 0.9 | Прогрессия и оборудование | [0.9-progression.md](updates/0.9-progression.md) |
-| 0.10 | Мультиплеер и совместимость | [0.10-multiplayer.md](updates/0.10-multiplayer.md) |
-| 1.0 | Полировка и релиз | [1.0-release.md](updates/1.0-release.md) |
+| 0.8 | Foundation Overhaul | [0.8-foundation.md](updates/0.8-foundation.md) |
+| 0.9 | Trauma Overhaul | [0.9-trauma.md](updates/0.9-trauma.md) |
+| 0.10 | Physiology Overhaul | [0.10-physiology.md](updates/0.10-physiology.md) |
+| 0.11 | Survival Overhaul | [0.11-survival.md](updates/0.11-survival.md) |
+| 0.12 | Surgery & Prosthetics | [0.12-surgery-prosthetics.md](updates/0.12-surgery-prosthetics.md) |
+| 0.13 | Ragdoll System | [0.13-ragdolls.md](updates/0.13-ragdolls.md) |
+| 0.14 | Medical Interface | [0.14-medical-interface.md](updates/0.14-medical-interface.md) |
+| 0.15 | Medical Progression | [0.15-progression.md](updates/0.15-progression.md) |
+| 0.16 | Multiplayer & Compatibility | [0.16-multiplayer.md](updates/0.16-multiplayer.md) |
+| 1.0 | Final Polish | [1.0-release.md](updates/1.0-release.md) |
 
-## После 1.0
+## После 1.0 (не утверждено)
 
-1.1 — терморегуляция, жажда; 1.2 — сон, усталость, стресс; 1.3 — расширенная хирургия; 1.4 — мобы; 1.5 — токсины и опасная среда; 1.6 — опциональные интеграции, включая NerveForge только по отдельному запросу; 2.0 — расширенное выживание.
-
-Не реализовывать эти предложения до утверждения.
+Сон, усталость, стресс; медицинская система мобов; токсины и опасная среда; опциональные интеграции, включая NerveForge только по отдельному запросу; расширенное выживание. Температура, жажда и расширенная хирургия перенесены в 0.11 и 0.12. Не реализовывать оставшиеся предложения без утверждения.
