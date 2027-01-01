@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="lastpulse"
 version="${mod_version}"
 displayName="Last Pulse"
-description="An original injury and recovery system for Minecraft. Development scaffold."
+description="Localized injuries, blood loss and targeted treatment with craftable supplies."
 
 [[dependencies.lastpulse]]
 modId="neoforge"
@@ -21,3 +21,16 @@ type="required"
 versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"
+
+[[dependencies.lastpulse]]
+modId="legendarysurvivaloverhaul"
+type="optional"
+versionRange="[2.4.7.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+config="lastpulse.client.mixins.json"
+
+[[mixins]]
+config="lastpulse.common.mixins.json"

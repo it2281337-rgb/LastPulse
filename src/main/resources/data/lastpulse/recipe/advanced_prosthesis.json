@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lastpulse:mechanical_prosthesis"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "lastpulse:circuit"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:advanced_prosthesis",
+    "count": 1
+  }
+}

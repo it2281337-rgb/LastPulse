@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:brewing_stand"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:glass"
+    },
+    {
+      "item": "lastpulse:extract"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:laboratory",
+    "count": 1
+  }
+}

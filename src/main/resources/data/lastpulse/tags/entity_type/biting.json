@@ -1,0 +1,16 @@
+{
+  "values": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:zombie_villager",
+    "minecraft:wolf",
+    "minecraft:spider",
+    "minecraft:cave_spider",
+    "minecraft:fox",
+    "minecraft:polar_bear",
+    "minecraft:ravager",
+    "minecraft:zoglin",
+    "minecraft:hoglin"
+  ]
+}

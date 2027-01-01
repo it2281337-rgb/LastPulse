@@ -1,0 +1,21 @@
+{
+  version: 3,
+  zones: {
+    left_hand: {
+      skin: 48, muscle: 63, bone: 100, blood_supply: 78,
+      pain: 37, contamination: 22, infection: 18,
+      wounds: [{type: "lastpulse:cut", value: 40}],
+      dressings: [{type: "lastpulse:bandage", value: 72}]
+    }
+  },
+  vitals: {
+    blood: 63.5d, external: 1.25d, internal: 0.0d,
+    pressure: 70.0d, pulse: 98.0d, oxygen: 86.0d, brain: 91.0d,
+    consciousness: 82.0d, pain: 37.0d, adrenaline: 12.0d,
+    clotting: 60.0d, phase_ticks: 20, phase: "shock"
+  },
+  condition: {
+    grime: 28, systemic: 9, temperature: 12,
+    drugs: {velin: {level: 31, tolerance: 16, withdrawal: 4}}
+  }
+}

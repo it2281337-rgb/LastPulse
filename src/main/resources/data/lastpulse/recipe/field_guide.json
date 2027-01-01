@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "lastpulse:cloth"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:field_guide",
+    "count": 1
+  }
+}

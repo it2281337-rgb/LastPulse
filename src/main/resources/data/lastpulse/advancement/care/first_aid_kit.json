@@ -1,0 +1,30 @@
+{
+  "parent": "lastpulse:care/medical_bench",
+  "display": {
+    "icon": {
+      "id": "lastpulse:first_aid_kit"
+    },
+    "title": {
+      "translate": "lastpulse.goal.first_aid_kit"
+    },
+    "description": {
+      "translate": "lastpulse.goal.first_aid_kit.hint"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lastpulse:first_aid_kit"
+          }
+        ]
+      }
+    }
+  }
+}

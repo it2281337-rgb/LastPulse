@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lastpulse:bandage"
+    },
+    {
+      "item": "lastpulse:antiseptic"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:sterile_bandage",
+    "count": 1
+  }
+}

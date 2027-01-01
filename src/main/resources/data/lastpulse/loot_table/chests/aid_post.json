@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:field_guide"
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:first_aid_kit"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:bandage"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:splint"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:cloth"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lastpulse:cloth"
+    },
+    {
+      "item": "lastpulse:cloth"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:makeshift_bandage",
+    "count": 1
+  }
+}

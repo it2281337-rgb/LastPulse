@@ -1,0 +1,25 @@
+{
+  "station": { "subtitle": "lastpulse.subtitle.station", "sounds": ["lastpulse:station"] },
+  "surgery_success": { "subtitle": "lastpulse.subtitle.surgery_success", "sounds": ["lastpulse:surgery_success"] },
+  "surgery_error": { "subtitle": "lastpulse.subtitle.surgery_error", "sounds": ["lastpulse:surgery_error"] },
+  "step": { "subtitle": "lastpulse.subtitle.step", "sounds": ["lastpulse:step"] },
+  "slip": { "subtitle": "lastpulse.subtitle.slip", "sounds": ["lastpulse:slip"] },
+  "wrap": {
+    "subtitle": "lastpulse.subtitle.wrap",
+    "sounds": [
+      "lastpulse:wrap"
+    ]
+  },
+  "snap": {
+    "subtitle": "lastpulse.subtitle.snap",
+    "sounds": [
+      "lastpulse:snap"
+    ]
+  },
+  "peel": {
+    "subtitle": "lastpulse.subtitle.peel",
+    "sounds": [
+      "lastpulse:peel"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lastpulse:item/laboratory",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "lastpulse:item/laboratory",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lastpulse:item/laboratory",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lastpulse:item/laboratory",
+      "y": 270
+    }
+  }
+}

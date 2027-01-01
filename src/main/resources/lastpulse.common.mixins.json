@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.it2281337.lastpulse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["GroundControl"],
+  "injectors": { "defaultRequire": 1 }
+}

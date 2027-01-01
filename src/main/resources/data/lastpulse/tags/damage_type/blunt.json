@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:generic",
+    "minecraft:fly_into_wall",
+    "minecraft:sonic_boom",
+    "minecraft:thrown",
+    "minecraft:wind_charge",
+    "minecraft:spit"
+  ]
+}

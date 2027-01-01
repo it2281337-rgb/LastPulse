@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lastpulse:gauze"
+    },
+    {
+      "item": "lastpulse:medical_glue"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:plaster",
+    "count": 2
+  }
+}

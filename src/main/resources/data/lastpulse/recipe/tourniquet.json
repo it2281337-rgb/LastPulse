@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lastpulse:cloth"
+    },
+    {
+      "item": "lastpulse:cloth"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:tourniquet",
+    "count": 1
+  }
+}

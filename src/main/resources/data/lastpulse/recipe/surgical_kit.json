@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lastpulse:sterile_bandage"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:flint"
+    },
+    {
+      "item": "lastpulse:antiseptic"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:surgical_kit",
+    "count": 1
+  }
+}

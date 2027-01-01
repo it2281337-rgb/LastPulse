@@ -8,6 +8,7 @@ base { archivesName = mod_id }
 java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
 neoForge {
     version = neo_version
+    addModdingDependenciesTo(sourceSets.test)
     runs {
         client { client() }
         server { server(); programArgument '--nogui' }
@@ -23,3 +24,11 @@ tasks.named('processResources', ProcessResources) {
         expand(mod_version: mod_version)
     }
 }
+
+repositories { mavenCentral() }
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.12.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.named('test', Test) { useJUnitPlatform() }

@@ -1,0 +1,30 @@
+{
+  "parent": "lastpulse:care/circuit",
+  "display": {
+    "icon": {
+      "id": "lastpulse:advanced_prosthesis"
+    },
+    "title": {
+      "translate": "lastpulse.goal.advanced_prosthesis"
+    },
+    "description": {
+      "translate": "lastpulse.goal.advanced_prosthesis.hint"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lastpulse:advanced_prosthesis"
+          }
+        ]
+      }
+    }
+  }
+}

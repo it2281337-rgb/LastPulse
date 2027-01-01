@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "lastpulse:cloth"
+    }
+  ],
+  "result": {
+    "id": "lastpulse:first_aid_kit",
+    "count": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:field_guide"
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:extract"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:antiseptic"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:gauze"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lastpulse:soap"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lastpulse:item/cabinet",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "lastpulse:item/cabinet",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lastpulse:item/cabinet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lastpulse:item/cabinet",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "lastpulse:item/cabinet",
+      "y": 0
+    },
+    "facing=down": {
+      "model": "lastpulse:item/cabinet",
+      "y": 0
+    }
+  }
+}

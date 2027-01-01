@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.it2281337.lastpulse.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ArmorVisibility", "HeldVisibility", "LimpModel"],
+  "injectors": { "defaultRequire": 1 }
+}
